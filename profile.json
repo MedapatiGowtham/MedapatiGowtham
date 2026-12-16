@@ -1,81 +1,91 @@
 {
   "username": "MedapatiGowtham",
-  "name": "Gowtham Medapati",
-  "role": "Full Stack Developer | AI Enthusiast",
+  "name": "Medapati Gowtham",
+  "role": "Computer Science and Engineering Student",
   "photo": "assets/photo.jpg",
-
-  "location": "Your City, India",
-  "college": "Your College Name, B.Tech 2023-2027",
-  "learning": "Learning: System Design, Cloud, AI Agents",
-
-  "tagline": "Building scalable apps, backend systems and AI-powered solutions.",
-  "footer": "Thanks for stopping by - let's build something that scales.",
-
+  "location": "Palakollu, India",
+  "college": "Sri Vasavi Engineering College | Class of 2028",
+  "learning": "Learning: Machine Learning and System Design",
+  "tagline": "Computer Science and Engineering student at Sri Vasavi Engineering College.",
+  "footer": "Thanks for visiting my profile!",
   "links": {
-    "Email": "mailto:you@example.com",
-    "LinkedIn": "https://www.linkedin.com/in/your-handle/",
+    "Email": "mailto:medapatigowtham9@gmail.com",
+    "LinkedIn": "https://www.linkedin.com/in/medapati-gowtham-5aa671383/",
     "GitHub": "https://github.com/MedapatiGowtham",
-    "LeetCode": "https://leetcode.com/u/your-handle/",
-    "CodeChef": "https://www.codechef.com/users/your-handle",
-    "GeeksforGeeks": "https://www.geeksforgeeks.org/user/your-handle/",
-    "HackerRank": "https://www.hackerrank.com/your-handle"
+    "LeetCode": "https://leetcode.com/u/gowtham_9123/",
+    "CodeChef": "https://www.codechef.com/users/u25a85a0541",
+    "GeeksforGeeks": "https://www.geeksforgeeks.org/profile/medapatigpb03?tab=activity"
   },
-
   "terminal": [
     "$ whoami",
-    "Gowtham - Full Stack Developer",
-    "$ cat stack.txt",
-    "React | Node.js | Python | Docker | AWS",
-    "$ git log --oneline -1",
-    "a1b2c3d shipping something new every week"
+    "Medapati Gowtham | CSE | Class of 2028",
+    "$ cat skills.txt",
+    "Java | Python | MongoDB | MySQL | DSA",
+    "$ cat learning.txt",
+    "Machine Learning | System Design"
   ],
-
   "stack": {
-    "Languages": ["Python", "Java", "JavaScript", "TypeScript", "C++", "HTML", "CSS"],
-    "Frontend": ["React", "Next.js", "Tailwind", "Vue"],
-    "Backend": ["Node.js", "Express", "Spring Boot", "FastAPI"],
-    "Databases": ["MongoDB", "MySQL", "PostgreSQL", "Redis"],
-    "Cloud & Tools": ["Docker", "Git", "GitHub", "Linux", "AWS"]
+    "Languages": [
+      "Java",
+      "Python"
+    ],
+    "Databases": [
+      "MongoDB",
+      "MySQL"
+    ],
+    "Problem Solving": [
+      "DSA"
+    ]
   },
-
   "achievements": [
-    "Hackathon Finalist",
-    "Department Topper",
-    "Open Source Contributor",
-    "Team Lead"
+    "",
+    "",
+    "",
+    ""
   ],
-
   "competitive": [
-    {"name": "LeetCode", "value": "100+", "label": "problems solved", "user": "your-handle", "progress": 0.4},
-    {"name": "CodeChef", "value": "50+", "label": "problems solved", "user": "your-handle", "progress": 0.3},
-    {"name": "GeeksforGeeks", "value": "100+", "label": "problems solved", "user": "your-handle", "progress": 0.4},
-    {"name": "HackerRank", "value": "5", "label": "badges earned", "user": "your-handle", "progress": 0.5}
+    {
+      "name": "LeetCode",
+      "user": "gowtham_9123"
+    },
+    {
+      "name": "CodeChef",
+      "user": "u25a85a0541"
+    },
+    {
+      "name": "GeeksforGeeks",
+      "user": "medapatigpb03"
+    }
   ],
-
   "projects": [
     {
-      "name": "project-one",
-      "desc": "One or two lines about what this project does and why it matters.",
-      "tags": ["React", "Node.js", "MongoDB"],
-      "url": "https://github.com/MedapatiGowtham/project-one"
+      "name": "Skill Bridge",
+      "desc": "Connects students and job seekers with mentors, courses and employers through a shared skills catalog.",
+      "tags": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "url": "https://github.com/MedapatiGowtham/skill-bridge"
     },
     {
-      "name": "project-two",
-      "desc": "Describe the problem you solved and the key feature you built.",
-      "tags": ["Python", "FastAPI"],
-      "url": "https://github.com/MedapatiGowtham/project-two"
+      "name": "",
+      "desc": "",
+      "tags": [],
+      "url": ""
     },
     {
-      "name": "project-three",
-      "desc": "A short description of your third project.",
-      "tags": ["Java", "Spring Boot"],
-      "url": "https://github.com/MedapatiGowtham/project-three"
+      "name": "",
+      "desc": "",
+      "tags": [],
+      "url": ""
     },
     {
-      "name": "project-four",
-      "desc": "A short description of your fourth project.",
-      "tags": ["HTML", "CSS", "JavaScript"],
-      "url": "https://github.com/MedapatiGowtham/project-four"
+      "name": "",
+      "desc": "",
+      "tags": [],
+      "url": ""
     }
   ]
 }
