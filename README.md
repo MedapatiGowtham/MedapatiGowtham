@@ -24,20 +24,20 @@
 
 <img src="assets/trophies.svg" width="100%" alt="trophies"/>
 
-<img src="assets/achievements.svg" width="100%" alt="achievements"/>
+
 
 <img src="assets/competitive.svg" width="100%" alt="competitive"/>
 
 <img src="assets/projects.svg" width="100%" alt="projects"/>
 
-<p align="center"><a href="https://github.com/MedapatiGowtham/project-one">project-one</a> · <a href="https://github.com/MedapatiGowtham/project-two">project-two</a> · <a href="https://github.com/MedapatiGowtham/project-three">project-three</a> · <a href="https://github.com/MedapatiGowtham/project-four">project-four</a></p>
+<p align="center"><a href="https://github.com/MedapatiGowtham/skill-bridge">Skill Bridge</a></p>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/MedapatiGowtham/MedapatiGowtham/output/snake-dark.svg" alt="snake contribution graph"/>
 </p>
 
 <p align="center">
-<a href="mailto:you@example.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/your-handle/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://github.com/MedapatiGowtham"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://leetcode.com/u/your-handle/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a> <a href="https://www.codechef.com/users/your-handle"><img alt="CodeChef" src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a> <a href="https://www.geeksforgeeks.org/user/your-handle/"><img alt="GeeksforGeeks" src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a> <a href="https://www.hackerrank.com/your-handle"><img alt="HackerRank" src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
+<a href="mailto:medapatigowtham9@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/medapati-gowtham-5aa671383/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://github.com/MedapatiGowtham"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://leetcode.com/u/gowtham_9123/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a> <a href="https://www.codechef.com/users/u25a85a0541"><img alt="CodeChef" src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a> <a href="https://www.geeksforgeeks.org/profile/medapatigpb03?tab=activity"><img alt="GeeksforGeeks" src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
 </p>
 
-<p align="center"><sub>Thanks for stopping by - let's build something that scales.</sub></p>
+<p align="center"><sub>Thanks for visiting my profile!</sub></p>
