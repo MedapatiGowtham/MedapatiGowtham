@@ -1,0 +1,81 @@
+{
+  "username": "MedapatiGowtham",
+  "name": "Gowtham Medapati",
+  "role": "Full Stack Developer | AI Enthusiast",
+  "photo": "assets/photo.jpg",
+
+  "location": "Your City, India",
+  "college": "Your College Name, B.Tech 2023-2027",
+  "learning": "Learning: System Design, Cloud, AI Agents",
+
+  "tagline": "Building scalable apps, backend systems and AI-powered solutions.",
+  "footer": "Thanks for stopping by - let's build something that scales.",
+
+  "links": {
+    "Email": "mailto:you@example.com",
+    "LinkedIn": "https://www.linkedin.com/in/your-handle/",
+    "GitHub": "https://github.com/MedapatiGowtham",
+    "LeetCode": "https://leetcode.com/u/your-handle/",
+    "CodeChef": "https://www.codechef.com/users/your-handle",
+    "GeeksforGeeks": "https://www.geeksforgeeks.org/user/your-handle/",
+    "HackerRank": "https://www.hackerrank.com/your-handle"
+  },
+
+  "terminal": [
+    "$ whoami",
+    "Gowtham - Full Stack Developer",
+    "$ cat stack.txt",
+    "React | Node.js | Python | Docker | AWS",
+    "$ git log --oneline -1",
+    "a1b2c3d shipping something new every week"
+  ],
+
+  "stack": {
+    "Languages": ["Python", "Java", "JavaScript", "TypeScript", "C++", "HTML", "CSS"],
+    "Frontend": ["React", "Next.js", "Tailwind", "Vue"],
+    "Backend": ["Node.js", "Express", "Spring Boot", "FastAPI"],
+    "Databases": ["MongoDB", "MySQL", "PostgreSQL", "Redis"],
+    "Cloud & Tools": ["Docker", "Git", "GitHub", "Linux", "AWS"]
+  },
+
+  "achievements": [
+    "Hackathon Finalist",
+    "Department Topper",
+    "Open Source Contributor",
+    "Team Lead"
+  ],
+
+  "competitive": [
+    {"name": "LeetCode", "value": "100+", "label": "problems solved", "user": "your-handle", "progress": 0.4},
+    {"name": "CodeChef", "value": "50+", "label": "problems solved", "user": "your-handle", "progress": 0.3},
+    {"name": "GeeksforGeeks", "value": "100+", "label": "problems solved", "user": "your-handle", "progress": 0.4},
+    {"name": "HackerRank", "value": "5", "label": "badges earned", "user": "your-handle", "progress": 0.5}
+  ],
+
+  "projects": [
+    {
+      "name": "project-one",
+      "desc": "One or two lines about what this project does and why it matters.",
+      "tags": ["React", "Node.js", "MongoDB"],
+      "url": "https://github.com/MedapatiGowtham/project-one"
+    },
+    {
+      "name": "project-two",
+      "desc": "Describe the problem you solved and the key feature you built.",
+      "tags": ["Python", "FastAPI"],
+      "url": "https://github.com/MedapatiGowtham/project-two"
+    },
+    {
+      "name": "project-three",
+      "desc": "A short description of your third project.",
+      "tags": ["Java", "Spring Boot"],
+      "url": "https://github.com/MedapatiGowtham/project-three"
+    },
+    {
+      "name": "project-four",
+      "desc": "A short description of your fourth project.",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "url": "https://github.com/MedapatiGowtham/project-four"
+    }
+  ]
+}
