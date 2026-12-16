@@ -25,16 +25,20 @@
     "Machine Learning | System Design"
   ],
   "stack": {
-    "Languages": [
+    "Languages & Frontend": [
+      "React",
       "Java",
-      "Python"
+      "Python",
+      "C"
     ],
-    "Databases": [
+    "Backend": [
       "MongoDB",
-      "MySQL"
+      "MySQL",
+      "Node.js",
+      "Express"
     ],
-    "Problem Solving": [
-      "DSA"
+    "Cloud": [
+      "AWS"
     ]
   },
   "achievements": [
@@ -87,5 +91,19 @@
       "tags": [],
       "url": ""
     }
+  ],
+  "chat": [
+    "Hey! Quick intro?",
+    "Hi, I’m Gowtham! I’m a CSE student at Sri Vasavi Engineering College.",
+    "What do you build?",
+    "Web apps like Skill Bridge, which connects students with mentors.",
+    "Tech you reach for?",
+    "Java · Python · MongoDB · MySQL",
+    "And right now?",
+    "I’m practicing DSA and learning machine learning and system design."
+  ],
+  "intro": [
+    "CSE student · Class of 2028",
+    "Building Skill Bridge"
   ]
 }
