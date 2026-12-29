@@ -49,8 +49,6 @@
 
 <img src="assets/activity.svg" width="100%" alt="activity"/>
 
-
-
 <h2>🏆 Competitive Programming</h2>
 <table align="center">
 <tr><th>Platform</th><th>Profile</th></tr>
