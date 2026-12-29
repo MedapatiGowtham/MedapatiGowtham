@@ -746,6 +746,30 @@ BADGES = {"Email": ("D14836", "gmail"), "LinkedIn": ("0077B5", "linkedin"),
           "HackerRank": ("2EC866", "hackerrank")}
 
 
+def tech_stack():
+    return "<h2>Tech Stack</h2>\n\n<h3>Frontend &amp; Languages</h3>\n<p>\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg\" width=\"28\" height=\"28\" alt=\"HTML\"/> <sub>HTML</sub>&nbsp;&nbsp;&nbsp;\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg\" width=\"28\" height=\"28\" alt=\"CSS\"/> <sub>CSS</sub>&nbsp;&nbsp;&nbsp;\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg\" width=\"28\" height=\"28\" alt=\"JavaScript\"/> <sub>JavaScript</sub>&nbsp;&nbsp;&nbsp;\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg\" width=\"28\" height=\"28\" alt=\"React\"/> <sub>React</sub>&nbsp;&nbsp;&nbsp;\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg\" width=\"28\" height=\"28\" alt=\"Java\"/> <sub>Java</sub>&nbsp;&nbsp;&nbsp;\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg\" width=\"28\" height=\"28\" alt=\"Python\"/> <sub>Python</sub>&nbsp;&nbsp;&nbsp;\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg\" width=\"28\" height=\"28\" alt=\"C\"/> <sub>C</sub>\n</p>\n\n<h3>Backend</h3>\n<p>\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg\" width=\"28\" height=\"28\" alt=\"Node.js\"/> <sub>Node.js</sub>&nbsp;&nbsp;&nbsp;\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg\" width=\"28\" height=\"28\" alt=\"Express\"/> <sub>Express</sub>\n</p>\n\n<h3>Databases</h3>\n<p>\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg\" width=\"28\" height=\"28\" alt=\"MongoDB\"/> <sub>MongoDB</sub>\n</p>\n\n<h3>Cloud</h3>\n<p>\n<img src=\"https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg\" width=\"44\" height=\"28\" alt=\"AWS\"/> <sub>AWS</sub>\n</p>"
+
+
+def competitive_table(cfg):
+    platforms = {
+        "LeetCode": ("leetcode.com/u/", "FFA116", "leetcode"),
+        "GeeksforGeeks": ("www.geeksforgeeks.org/profile/", "2F8D46", "geeksforgeeks"),
+        "CodeChef": ("www.codechef.com/users/", "5B4638", "codechef"),
+    }
+    rows = []
+    for entry in cfg["competitive"]:
+        name, user = entry["name"], entry["user"]
+        if name not in platforms or not user:
+            continue
+        base, color, logo = platforms[name]
+        url = esc("https://" + base + user + "/")
+        badge = (f"https://img.shields.io/badge/{name.replace(' ', '_').upper()}-{color}"
+                 f"?style=for-the-badge&logo={logo}&logoColor=white")
+        rows.append(f'<tr><td>{esc(name)}</td><td><a href="{url}"><img src="{badge}" alt="{esc(name)} profile"/></a></td></tr>')
+    return ('<h2>🏆 Competitive Programming</h2>\n<table align="center">\n'
+            '<tr><th>Platform</th><th>Profile</th></tr>\n' + '\n'.join(rows) + '\n</table>')
+
+
 def readme(cfg):
     u = cfg["username"]
     badges = []
@@ -768,7 +792,7 @@ def readme(cfg):
 
 <img src="assets/about-me.gif" width="100%" alt="{esc(' '.join(cfg['chat'][1::2]))}"/>
 
-<img src="assets/keyboard.gif" width="100%" alt="Tech stack — {esc(', '.join(v for group in cfg['stack'].values() for v in group))}"/>
+{tech_stack()}
 
 <p align="center">
 {img("stats-bars", "49%")}
@@ -781,19 +805,9 @@ def readme(cfg):
 
 {img("activity")}
 
-{img("trophies")}
-
 {img("achievements") if any(v.strip() for v in cfg["achievements"]) else ""}
 
-{img("competitive")}
-
-{img("projects")}
-
-<p align="center">{plinks}</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/{u}/{u}/output/snake-dark.svg" alt="snake contribution graph"/>
-</p>
+{competitive_table(cfg)}
 
 <p align="center">
 {" ".join(badges)}
