@@ -9,33 +9,33 @@
 
 <img src="assets/about-me.gif" width="100%" alt="Hi, I’m Gowtham! I’m a CSE student at Sri Vasavi Engineering College. Web apps like Skill Bridge, which connects students with mentors. Java · Python · MongoDB · MySQL I’m practicing DSA and learning machine learning and system design."/>
 
-<h3>Tech Stack</h3>
+<h2>Tech Stack</h2>
 
-<p><strong>Frontend &amp; Languages</strong></p>
+<h3>Frontend &amp; Languages</h3>
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="22" height="22" alt="HTML"/> HTML&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="22" height="22" alt="CSS"/> CSS&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="22" height="22" alt="JavaScript"/> JavaScript&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="22" height="22" alt="React"/> React&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="22" height="22" alt="Java"/> Java&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="22" height="22" alt="Python"/> Python&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="22" height="22" alt="C"/> C
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="36" height="36" alt="HTML"/> HTML&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="36" height="36" alt="CSS"/> CSS&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript"/> JavaScript&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="36" height="36" alt="React"/> React&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="36" height="36" alt="Java"/> Java&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="36" height="36" alt="Python"/> Python&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="36" height="36" alt="C"/> C
 </p>
 
-<p><strong>Backend</strong></p>
+<h3>Backend</h3>
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="22" height="22" alt="Node.js"/> Node.js&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" width="22" height="22" alt="Express"/> Express
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js"/> Node.js&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" width="36" height="36" alt="Express"/> Express
 </p>
 
-<p><strong>Databases</strong></p>
+<h3>Databases</h3>
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="22" height="22" alt="MongoDB"/> MongoDB
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="36" height="36" alt="MongoDB"/> MongoDB
 </p>
 
-<p><strong>Cloud</strong></p>
+<h3>Cloud</h3>
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="35" height="22" alt="AWS"/> AWS
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="52" height="36" alt="AWS"/> AWS
 </p>
 
 <p align="center">
