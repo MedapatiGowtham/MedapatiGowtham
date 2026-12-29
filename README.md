@@ -9,33 +9,33 @@
 
 <img src="assets/about-me.gif" width="100%" alt="Hi, I’m Gowtham! I’m a CSE student at Sri Vasavi Engineering College. Web apps like Skill Bridge, which connects students with mentors. Java · Python · MongoDB · MySQL I’m practicing DSA and learning machine learning and system design."/>
 
-<h2>Tech Stack</h2>
+<h3>Tech Stack</h3>
 
-<h3>Frontend &amp; Languages</h3>
+<p><strong>Frontend &amp; Languages</strong></p>
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="28" height="28" alt="HTML"/> <sub>HTML</sub>&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="28" height="28" alt="CSS"/> <sub>CSS</sub>&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="28" height="28" alt="JavaScript"/> <sub>JavaScript</sub>&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="28" height="28" alt="React"/> <sub>React</sub>&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="28" height="28" alt="Java"/> <sub>Java</sub>&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="28" height="28" alt="Python"/> <sub>Python</sub>&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="28" height="28" alt="C"/> <sub>C</sub>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="22" height="22" alt="HTML"/> HTML&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="22" height="22" alt="CSS"/> CSS&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="22" height="22" alt="JavaScript"/> JavaScript&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="22" height="22" alt="React"/> React&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="22" height="22" alt="Java"/> Java&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="22" height="22" alt="Python"/> Python&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="22" height="22" alt="C"/> C
 </p>
 
-<h3>Backend</h3>
+<p><strong>Backend</strong></p>
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="28" height="28" alt="Node.js"/> <sub>Node.js</sub>&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" width="28" height="28" alt="Express"/> <sub>Express</sub>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="22" height="22" alt="Node.js"/> Node.js&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" width="22" height="22" alt="Express"/> Express
 </p>
 
-<h3>Databases</h3>
+<p><strong>Databases</strong></p>
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="28" height="28" alt="MongoDB"/> <sub>MongoDB</sub>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="22" height="22" alt="MongoDB"/> MongoDB
 </p>
 
-<h3>Cloud</h3>
+<p><strong>Cloud</strong></p>
 <p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="44" height="28" alt="AWS"/> <sub>AWS</sub>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="35" height="22" alt="AWS"/> AWS
 </p>
 
 <p align="center">
@@ -48,6 +48,8 @@
 <img src="assets/crane-contributions.svg" width="100%" alt="crane-contributions"/>
 
 <img src="assets/activity.svg" width="100%" alt="activity"/>
+
+
 
 <h2>🏆 Competitive Programming</h2>
 <table align="center">
