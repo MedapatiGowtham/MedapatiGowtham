@@ -9,7 +9,34 @@
 
 <img src="assets/about-me.gif" width="100%" alt="Hi, I’m Gowtham! I’m a CSE student at Sri Vasavi Engineering College. Web apps like Skill Bridge, which connects students with mentors. Java · Python · MongoDB · MySQL I’m practicing DSA and learning machine learning and system design."/>
 
-<img src="assets/keyboard.gif" width="100%" alt="Tech stack — React, Java, Python, C, MongoDB, MySQL, Node.js, Express, AWS"/>
+<h2>Tech Stack</h2>
+
+<h3>Frontend &amp; Languages</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="28" height="28" alt="HTML"/> <sub>HTML</sub>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="28" height="28" alt="CSS"/> <sub>CSS</sub>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="28" height="28" alt="JavaScript"/> <sub>JavaScript</sub>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="28" height="28" alt="React"/> <sub>React</sub>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="28" height="28" alt="Java"/> <sub>Java</sub>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="28" height="28" alt="Python"/> <sub>Python</sub>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="28" height="28" alt="C"/> <sub>C</sub>
+</p>
+
+<h3>Backend</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="28" height="28" alt="Node.js"/> <sub>Node.js</sub>&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" width="28" height="28" alt="Express"/> <sub>Express</sub>
+</p>
+
+<h3>Databases</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" width="28" height="28" alt="MongoDB"/> <sub>MongoDB</sub>
+</p>
+
+<h3>Cloud</h3>
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="44" height="28" alt="AWS"/> <sub>AWS</sub>
+</p>
 
 <p align="center">
 <img src="assets/stats-bars.svg" width="49%" alt="stats-bars"/>
@@ -22,19 +49,15 @@
 
 <img src="assets/activity.svg" width="100%" alt="activity"/>
 
-<img src="assets/trophies.svg" width="100%" alt="trophies"/>
 
 
-
-<img src="assets/competitive.svg" width="100%" alt="competitive"/>
-
-<img src="assets/projects.svg" width="100%" alt="projects"/>
-
-<p align="center"><a href="https://github.com/MedapatiGowtham/skill-bridge">Skill Bridge</a></p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/MedapatiGowtham/MedapatiGowtham/output/snake-dark.svg" alt="snake contribution graph"/>
-</p>
+<h2>🏆 Competitive Programming</h2>
+<table align="center">
+<tr><th>Platform</th><th>Profile</th></tr>
+<tr><td>LeetCode</td><td><a href="https://leetcode.com/u/gowtham_9123/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode profile"/></a></td></tr>
+<tr><td>CodeChef</td><td><a href="https://www.codechef.com/users/u25a85a0541/"><img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef profile"/></a></td></tr>
+<tr><td>GeeksforGeeks</td><td><a href="https://www.geeksforgeeks.org/profile/medapatigpb03/"><img src="https://img.shields.io/badge/GEEKSFORGEEKS-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks profile"/></a></td></tr>
+</table>
 
 <p align="center">
 <a href="mailto:medapatigowtham9@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <a href="https://www.linkedin.com/in/medapati-gowtham-5aa671383/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="https://github.com/MedapatiGowtham"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a> <a href="https://leetcode.com/u/gowtham_9123/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/></a> <a href="https://www.codechef.com/users/u25a85a0541"><img alt="CodeChef" src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a> <a href="https://www.geeksforgeeks.org/profile/medapatigpb03?tab=activity"><img alt="GeeksforGeeks" src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
